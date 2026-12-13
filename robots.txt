@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://itsashhabur.github.io/kbs/sitemap.xml
