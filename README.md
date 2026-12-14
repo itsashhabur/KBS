@@ -8,7 +8,7 @@
 
 Narayanpur, Baduria, North 24 Parganas, West Bengal, India
 
-[![Visit website](https://img.shields.io/badge/Visit-Website-FF5900?style=for-the-badge)](https://itsashhabur.github.io/kbs/) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Enquire-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918641904526) [![Directions](https://img.shields.io/badge/Google_Maps-Directions-041C3B?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=KBS+Computer+Narayanpur+Baduria)
+[![Visit website](https://img.shields.io/badge/Visit-Website-FF5900?style=for-the-badge)](https://itsashhabur.github.io/KBS/) [![WhatsApp](https://img.shields.io/badge/WhatsApp-Enquire-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918641904526) [![Directions](https://img.shields.io/badge/Google_Maps-Directions-041C3B?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=KBS+Computer+Narayanpur+Baduria)
 
 <img src="assets/showcase.svg" width="100%" alt="Print, personalise, protect and connect" />
 
@@ -70,11 +70,11 @@ CCTV installation, IP cameras and security systems for homes and businesses.
 | | Details |
 |---|---|
 | Owner & Chief Technician | Firoj Kabir |
-| Phone | +91 86419 04526 / +91 90642 72430 |
+| Phone | +91 86419 04526 |
 | WhatsApp | [Start a conversation](https://wa.me/918641904526) |
-| Email | [info@kbscomputer.net](mailto:info@kbscomputer.net) |
+| Email | [info.kbscomputer@gmail.com](mailto:info.kbscomputer@gmail.com) |
 | Address | Near SBI CSP, Narayanpur, Baduria, North 24 Parganas, West Bengal – 743126 |
-| Website | [KBS Computer](https://itsashhabur.github.io/kbs/) · [kbscomputer.net](https://kbscomputer.net) |
+| Website | [KBS Computer](https://itsashhabur.github.io/KBS/) |
 
 <details>
 <summary><b>Website technology &amp; deployment</b></summary>
@@ -100,6 +100,6 @@ Upload all files to the repository root. In GitHub Settings → Pages, select th
 
 **KBS Computer · Your local creative and technology partner**
 
-[Explore website](https://itsashhabur.github.io/kbs/) · [Get in touch](https://wa.me/918641904526)
+[Explore website](https://itsashhabur.github.io/KBS/) · [Get in touch](https://wa.me/918641904526)
 
 </div>
